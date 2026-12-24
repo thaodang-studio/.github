@@ -6,4 +6,4 @@ Nơi mình thử nghiệm ý tưởng, xây dựng dự án và chia sẻ nhữn
 
 ## Thảo luận
 
-Có ý tưởng hay câu hỏi? Mở một discussion tại https://github.com/thaodang-studio/.github/discussions nhé.
+Có ý tưởng hay câu hỏi? Mở một discussion tại https://github.com/orgs/thaodang-studio/discussions nhé.
